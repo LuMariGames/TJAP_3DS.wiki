@@ -6,7 +6,7 @@
 6にセットすると秒速10打で連打を叩くAutoが出来る。  
 
 ## English  
-On the third page of the option, there is a setting item called continuous hitting speed.
+On the third page of the option, there is a setting item called continuous Roll speed.
 This is the feeling of hitting consecutive notes (balloon notes) every few f when auto.
 
 The 3DS is 60fps, so if you want to hit 10 hits per second,
