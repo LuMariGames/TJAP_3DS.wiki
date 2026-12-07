@@ -23,7 +23,9 @@ dan-i/
 
 因みにこれは太鼓さん大次郎で段位を作る時も同じやり方です(多分)。
 
-正直言って改良している自分でも不便だと思うので出来そうな時に対応させたいと思う(未定)  
+正直言って改良している自分でも不便だと思うので出来そうな時に対応させたいと思ったので#NEXTSONG 使える様にしました(過去形)
+と言う訳でこのやり方は古くなってます。
+今は簡単に作れる様になったのでドンドン作りましょう！
 
 ## English  
 The stage dojo does not feel like playing one song at a time like TJAP3 and OpenTaiko, so the stage made with that simulation is not supported.
